@@ -40,7 +40,7 @@ export default class FileIconManager extends IconManager {
 		if (leaf.getViewState().type !== 'file-explorer') return;
 
 		this.stopMutationObserver(this.containerEl);
-		this.containerEl = leaf.view.containerEl.find(':scope > .nav-files-container > div');
+		this.containerEl = leaf.view.containerEl.find('.nav-files-container > div');
 		this.setMutationsObserver(this.containerEl, {
 			subtree: true,
 			childList: true,
